@@ -10,4 +10,13 @@ View in your space (AR) and a video guide.
 
 Live link: https://jeetbhatia65-hue.github.io/niveeta-pod-3d/
 
+## Sample websites
+
+Four sample 3D websites for Niveeta: https://jeetbhatia65-hue.github.io/niveeta-pod-3d/samples/
+
+- Pod studio: https://jeetbhatia65-hue.github.io/niveeta-pod-3d/samples/pod-studio/
+- 41 colours: https://jeetbhatia65-hue.github.io/niveeta-pod-3d/samples/41-colours/
+- After dark: https://jeetbhatia65-hue.github.io/niveeta-pod-3d/samples/after-dark/
+- Drawing to real: https://jeetbhatia65-hue.github.io/niveeta-pod-3d/samples/drawing-to-real/
+
 © 2026 J3D (Jeet 3D Websites). All rights reserved. Not for copying, changing or reuse.
